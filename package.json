@@ -1,0 +1,33 @@
+{
+  "name": "image-converter-cli",
+  "version": "1.0.0",
+  "description": "CLI to convert images between formats (JPG, PNG, WebP, etc.) - single file or folder",
+  "main": "src/index.js",
+  "bin": {
+    "imgconvert": "src/cli.js",
+    "image-converter": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "convert": "node src/cli.js"
+  },
+  "keywords": [
+    "cli",
+    "image",
+    "convert",
+    "jpg",
+    "png",
+    "webp",
+    "commander"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "heic-convert": "^2.1.0",
+    "jimp": "^1.6.0",
+    "pdf-lib": "^1.17.1",
+    "pdf-to-img": "^5.0.0",
+    "sharp": "^0.33.5"
+  }
+}
